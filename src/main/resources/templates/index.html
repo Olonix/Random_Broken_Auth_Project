@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Broken Auth App</title>
+</head>
+<body>
+    <h1>Welcome to the Broken Auth App</h1>
+
+    <h2>Register</h2>
+    <form action="/register" method="post">
+        Username: <input name="username" type="text"><br>
+        Password: <input name="password" type="password"><br>
+        <input type="submit" value="Register">
+    </form>
+
+    <h2>Login</h2>
+    <form action="/login" method="post">
+        Username: <input name="username" type="text"><br>
+        Password: <input name="password" type="password"><br>
+        <input type="submit" value="Login">
+    </form>
+
+    <p th:text="${message}" style="color:red;"></p>
+</body>
+</html>
